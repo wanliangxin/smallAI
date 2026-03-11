@@ -1,0 +1,2 @@
+# smallAI
+smallAI小git
