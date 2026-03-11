@@ -1,2 +1,2 @@
 # smallAI
-smallAI小git
+这里是我关于AI的一切
